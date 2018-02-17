@@ -29,8 +29,7 @@ Manche hatten Bilder und Plakate aus den Archiven und Polizei-Unterlagen, andere
 
 „Die Bevölkerung begrüßt freudig das Ende des Krieges und der Militärherrschaft. Selbst konservative Kräfte wie die katholischen Arbeitervereine stellten sich auf den Boden der gegebenen Tatsachen und arbeiteten an der Neuordnung mit. In den bayrischen Städten und Gemeinden wählen die Menschen in Volksversammlungen nach dem russischen Vorbild Arbeiter-, Bauern-, Soldatenräte oder auch Bürger- Hochschul- Lehrer- und Schülerräte, zunächst spontan, später nach den Vorgaben der neuen Regierung.
 Insgesamt soll es etwa 7 000 Räte in Bayern gegeben haben(2), von denen die meisten Bauernräte waren.“
-
-[www.dietrich-grund.de/UnterhachingREVOLUTION.pdf](www.dietrich-grund.de/UnterhachingREVOLUTION.pdf)
+(www.dietrich-grund.de/UnterhachingREVOLUTION.pdf)
 
 ## Arbeitskreise heute
 Ausstellungen, Frauen-Rätinnen, Wegmarken, Bibliografien, Internet-Redaktion, Blick auf die Rechten,
