@@ -1,5 +1,6 @@
 14tägige abendliche Gesprächsrunden im www.feldcafe.de 
 # Was nach 99 Jahren Revolutionen zu tun bleibt …
+![http://feldcafe.de/wp-content/uploads/2017/12/revolution.jpg](http://feldcafe.de/wp-content/uploads/2017/12/revolution.jpg)
 ## Revolutionsgespräch im „Feldcafe 5vor12″ Donnerstag, zwei-wöchig um 19h (Georgenschwaigstr. 26 – U2 Milbertshofen)
 
 ### 23.11. war: Biographie eines Münchner Revolutionärs: Der rote Kommandant von Giesing
