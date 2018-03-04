@@ -7,6 +7,7 @@ Burschenschaften, Hochschulen, Handwerkskammern
 Kirchen und Verbände,
 
 ### In gutbürgerlichen Manieren verteidigt sie ihre Besitztümer gegen alle Veränderungen
-
+liberale Kreise, nationale Ideen der Alldeutschen und Germanen-tümler, Hammerbund und Thule
 
 ### Sie brachte die Nazis an die Macht, pflegt den Militarismus und die Rüstungsgeschäfte
+Bündnisse und Finanzierungen, der AfD bis heute
