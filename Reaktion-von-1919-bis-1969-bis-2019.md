@@ -12,7 +12,10 @@ liberale Kreise, nationale Ideen der Alldeutschen und Germanen-tümler, Hammerbu
 ### Sie brachte die Nazis an die Macht, pflegt den Militarismus und die Rüstungsgeschäfte
 Bündnisse und Finanzierungen, der AfD bis heute
 
-#1919
+# 1919
 
-#1969
+# 1969
 Die Reaktionen der Polizei kamen natürlich sofort, aber die Gerichte segneten die Verdrehungen der Polizei-Morde als Taten der Straßen-Kämpfenden und Unschuld der Einsatz-Kräfte ab. Die Untersuchungs-Akten sind sicher beseitigt ...
+
+# 2019
+Schon 2018 "feiert sich Bayern" und die Erfolge des Parlamentarismus, der Mehrheitspartei, und die SPD und Linke und Grüne granteln etwas hinterher, aber Asyl und [MUT-Bayern](http://MUT-Bayern.de) kennen sie offiziell nicht ...
