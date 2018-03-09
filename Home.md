@@ -9,6 +9,7 @@ Sie brachte die Nazis an die Macht, pflegt den Militarismus und die Rüstungsges
 
 
 ### Mühsam-Tagebücher
+[http://verbrecherverlag.de](http://verbrecherverlag.de)
 
 ## Heinrich Mann
 ### Rede zur Eisner-Gedenkfeier im Odeon München März 1919
