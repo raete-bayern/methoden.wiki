@@ -87,5 +87,5 @@ bei Hans Scholl und Willi Graf vorbereiten, am 23.2. werden wir vielleicht den F
 im FeldCafe der Volxküche „5 vor 12“ gab es wieder einen Überblick zur Rätezeit,
 
 ### Gegensprechanlage am 10.1.18
-mit Cornelia Naumann haben wir ihr neues Buch besprochen, [http://cornelia-naumann.de](http://cornelia-naumann.de) nachzuhören auf [http://podcast.lora924.de/publisher/category_feed/10/bunter-kessel.xml](http://podcast.lora924.de/publisher/category_feed/10/bunter-kessel.xml) oder direkt bei [http://django-lora-test.e4ff.pro-eu-west-1.openshiftapps.com/static/media/episodes/10Jan2018-21Uhr-Gegensprechanlage-ohne-Musik.mp3](Gegensprechanlage Fritz Revolutionsgespraeche mit Cornelia Naumann und www.feldcafe.de 5vor12) und www.feldcafe.de 5vor12
+mit Cornelia Naumann haben wir ihr neues Buch besprochen, [http://cornelia-naumann.de](http://cornelia-naumann.de) nachzuhören auf [http://podcast.lora924.de/publisher/category_feed/10/bunter-kessel.xml](http://podcast.lora924.de/publisher/category_feed/10/bunter-kessel.xml) oder direkt bei [Gegensprechanlage Fritz Revolutionsgespraeche mit Cornelia Naumann](http://django-lora-test.e4ff.pro-eu-west-1.openshiftapps.com/static/media/episodes/10Jan2018-21Uhr-Gegensprechanlage-ohne-Musik.mp3) und [www.feldcafe.de](http://www.feldcafe.de) 5vor12) und www.feldcafe.de 5vor12
 
