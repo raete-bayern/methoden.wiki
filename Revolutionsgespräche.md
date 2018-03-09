@@ -1,4 +1,4 @@
-14tägige abendliche Gesprächsrunden im www.feldcafe.de 
+## 14tägige donnerstag-abendliche Gesprächsrunden im [www.feldcafe.de](www.feldcafe.de) 
 # Was nach 99 Jahren Revolutionen zu tun bleibt …
 ![http://feldcafe.de/wp-content/uploads/2017/12/revolution.jpg](http://feldcafe.de/wp-content/uploads/2017/12/revolution.jpg)
 ## Revolutionsgespräch im „Feldcafe 5vor12″ Donnerstag, zwei-wöchig um 19h (Georgenschwaigstr. 26 – U2 Milbertshofen)
@@ -18,7 +18,7 @@ die von den Grundinformationen über Geschichten, Literatur, Personen und Folgen
 ## Gesprächsabend ab Do 16.11. im Cafe „5 vor 12“ ab etwa 19h – Georgenschwaigstr. 26 – U2 Milbertshofen
 Volxküche und Cafe „5 vor 12“
 
-Konzept für eine Werkstatt interaktiver Geschichtsarbeit
+## Konzept für eine Werkstatt interaktiver Geschichtsarbeit
 
 nach hundert Jahren erscheint uns der damalige Europäische Krieg (Franz Marc) grausig weit entfernt, der Sozialismus in Sachzwänge und Interessen zerlegt und die Demokratie zum parlamentarischen Bingo und Rechenspiel verkommen.
 Der Freistaat wird als monarchisches Partei-Eigentum verwaltet, Republik(aner) waren was Reaktionäres …
@@ -44,18 +44,18 @@ Ernst Toller ist in andern Ländern bekannter als in München,
 **Recherche-Kreise im Land**
 In ganz Bayern gab es etwa 7000 Räte, denn in allen Gemeinden und Bezirken wurde gewählt, nicht immer so mogelnd wie in Unterhaching, wo durch den kleinen Aushang nur der alte Gemeinderat Bescheid wusste und sich selbst zum Arbeiter, Bauern- und Soldatenrat der neuen Zeit wählte. Das neue Wahlrecht für Frauen wirkte noch nicht …
 
-Revolutionswerkstatt Januar- April 2017 in der Sendlinger Kulturschmiede wird wiederholt:
+## Revolutionswerkstatt Januar- April 2017 in der Sendlinger Kulturschmiede wird wiederholt:
 
 Die Dokumentation und unseren Revolutions-Stadtplan gibt es im Büro des Kurt-Eisner-Verein München, Westendstr. 19
 Heute haben wir weitere Recherche-Möglichkeiten, die umfangreiche Quellen leicht zugänglich machen: Auch deine Fragen werden wichtig!
 
-Fagestellungen und Forschungsvorhaben austauschen, Archiv-Begleitung, Ideen formulieren, anschauliche Berichte und Querverweise können von Studierenden und Schülern, Lehrkräften und Dozenten, Künstlern und Medien-Schaffenden
+Fragestellungen und Forschungsvorhaben austauschen, Archiv-Begleitung, Ideen formulieren, anschauliche Berichte und Querverweise können von Studierenden und Schülern, Lehrkräften und Dozenten, Künstlern und Medien-Schaffenden
 
 zum lustvollen Arbeiten mit Biografien und Situationen, bis zum Verständnis der Zusammenhänge von Krise und Faschismus, Religion und Autorität, Adel, Militarismus und Monarchie, Rüstungsgeschäften und Außen- wie Bündnispolitik, Banken- und Grundherrschaft … und Ständejustiz, wie sie z.B. Phlipp Loewenfeld für die Zeit nach der Niederschlagung beschreibt.
 
 Im Hintergrund die lebensfrohe Industrie- und Spießerkritik des Wandervogel, der eine breite Freizeit- Natur- und Reise-Kultur gründete, gegen das elitäre Spießertum der saufenden und rauchenden Burschenschaften und ihrer alten Verbindungs-Herren,
 
-die Anarchie der idealistischen Literaten von Red Marut / B. Traven und dem Ziegelbrenner, die Weltbühne und Kain, Naturisten und Ausdrucks- wie Nackt-TänzerInnen, Veganer, Kohlrabi-Apostel und Anthroposophen … die Pazifisten wie Kurt Eisner und Sara Sonja Lerch, Felix Fechenbach und Ernst Toller, ein bayrischer Matrose wie Rudi Egelhofer und die russischen Kriegsgefangenen …
+die Anarchie der idealistischen Literaten von Red Marut / B. Traven und dem Ziegelbrenner, die Weltbühne und die [Zeitschrift Kain von Erich Mühsam](https://de.wikipedia.org/wiki/Kain_%28Zeitschrift%29), Naturisten und Ausdrucks- wie Nackt-TänzerInnen, Veganer, Kohlrabi-Apostel und Anthroposophen … die Pazifisten wie Kurt Eisner und Sara Sonja Lerch, Felix Fechenbach und Ernst Toller, ein bayrischer Matrose wie Rudi Egelhofer und die russischen Kriegsgefangenen …
 
 mutiger Kampf der Frauen um ihre Rechte und gegen den Militarismus, patriarchale Bevormundung und rechtlose Ausbeutung des Gesinde …
 
@@ -64,13 +64,13 @@ die stolzen Ideen der Gleichheit und Menschenrechte, des gleichberechtigten Zusa
 Alles ist möglich und Gemeinschaftliches wird gefördert
 Gespräche mit dem Kulturreferat, Stiftungen etc
 
-plenumR zur Koordination und Orientierung
+# plenumR zur Koordination und Orientierung
 
 etwa alle sechs Wochen, gern auf Einladung an wechselnden öffentlichen Orten (ca 15-40 Personen)
 Berichte aus den Arbeitsgruppen, neue Verabredungen, Gäste aus anderen Projekten und Städten, …
 
-Arbeits-Website für inoffizielles: www.raete-muenchen.de
-Mailingliste zu abonnieren plenumR auf plenum_r-subscribe@lists.riseup.net>
+Arbeits-Website für inoffizielles: [www.raete-muenchen.de](www.raete-muenchen.de)
+Mailingliste zu abonnieren plenumR auf [<plenum_r-subscribe@lists.riseup.net>](mailto: <plenum_r-subscribe@lists.riseup.net>)
 
 Räterepublik, Anarchismus, Revolutionen, Palmsonntagsputsch, Räteregierung, Revolutionsgespräche http://seniorakademiemuenchen.wikispaces.com/Revolution
 
